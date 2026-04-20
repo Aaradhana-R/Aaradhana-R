@@ -1,16 +1,19 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Aaradhana</h1>
+<h3 align="center">🚀 Cybersecurity | AI | Data Science Enthusiast</h3>
 
-<!--
-**Aaradhana-R/Aaradhana-R** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=00FF00&center=true&vCenter=true&lines=Initializing+Profile...;Cybersecurity+Explorer+🛡️;AI+%26+ML+Learner+🤖;Building+Cool+Tech+⚡" />
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+```bash
+> whoami
+A passionate tech enthusiast focused on Cybersecurity, AI & Data Science
+
+> current_status
+Learning | Building | Growing 🚀
+
+> interests
+[ Ethical Hacking | Machine Learning | Secure Systems ]
